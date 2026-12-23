@@ -1,0 +1,21 @@
+name: Update progress
+on:
+  push:
+    paths: ["steps/**"]
+permissions:
+  contents: write
+concurrency: progress
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 progress.py
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update progress"
+          git push
