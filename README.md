@@ -5,11 +5,11 @@ A step-by-step path through every resource referenced in Nick Saraev's video [Th
 ## Progress
 
 <!-- progress:start -->
-`░░░░░░░░░░░░░░░░░░░░` **0%** (0 of 39)
+`█░░░░░░░░░░░░░░░░░░░` **5%** (2 of 39)
 
 | Step | Ticked | Status |
 |---|---|---|
-| [Step 1: AI history](steps/1-history.md) | 0 of 5 | Not started |
+| [Step 1: AI history](steps/1-history.md) | 2 of 5 | In progress |
 | [Step 2: How LLMs work](steps/2-how-llms-work.md) | 0 of 5 | Not started |
 | [Step 3: LLM deep dive](steps/3-llm-deep-dive.md) | 0 of 4 | Not started |
 | [Step 4: The AI stack and the labs](steps/4-stack-and-labs.md) | 0 of 4 | Not started |
